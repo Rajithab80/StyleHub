@@ -1,0 +1,88 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #1a1a1a;
+    background: #f6f1ea;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.25rem 2rem;
+    background: #1a1a1a;
+    color: #f6f1ea;
+}
+
+.brand {
+    font-size: 1.35rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+nav a {
+    color: #f6f1ea;
+    text-decoration: none;
+    font-family: system-ui, sans-serif;
+    font-size: 0.9rem;
+    margin-left: 1.25rem;
+}
+
+.status-ok {
+    border-color: #8fbc8f;
+}
+
+.status-bad {
+    border-color: #c45c4a;
+    color: #6b2c22;
+}
+
+.hero {
+    flex: 1;
+    padding: 4rem 2rem;
+    max-width: 40rem;
+}
+
+.eyebrow {
+    font-family: system-ui, sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #6b5e52;
+}
+
+h1 {
+    font-size: 3rem;
+    font-weight: normal;
+    margin: 0.25rem 0 1rem;
+}
+
+.lead {
+    font-size: 1.15rem;
+    line-height: 1.5;
+    color: #3d342c;
+}
+
+.status {
+    font-family: system-ui, sans-serif;
+    font-size: 0.9rem;
+    background: #fff;
+    border: 1px solid #e0d5c8;
+    padding: 0.85rem 1rem;
+}
+
+.site-footer {
+    padding: 1rem 2rem;
+    font-family: system-ui, sans-serif;
+    font-size: 0.8rem;
+    color: #6b5e52;
+}
